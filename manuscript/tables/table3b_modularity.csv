@@ -1,2 +1,0 @@
-modularity,modularity_lo,modularity_hi,n_boot,n_multi_actor_works,n_communities,communities
-0.02532244270257122,0.019110611384253785,0.04727818412923944,1000,599,3,"Academia_Intl,Academia_US,FDA_CDRH,FDA_Unspecified,Health_System,NIH_Other,Nonprofit_Other | EMA,FDA_CBER,FDA_CDER,FDA_NCTR,Industry | FDA_Other,Gov_Other_Intl,Gov_Other_US,Intl_Regulator,NIH_NIEHS_NTP,US_EPA"
