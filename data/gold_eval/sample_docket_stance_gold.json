@@ -1,0 +1,54 @@
+[
+  {
+    "comment_id": "FDA-2024-D-4689-0012",
+    "docket_id": "FDA-2024-D-4689",
+    "sector": "Industry_Trade",
+    "organization": "Example BioPharma Alliance",
+    "date": "2025-03-14",
+    "excerpt": "We strongly support the risk-based Context-of-Use (COU) credibility framework, provided FDA clarifies lifecycle maintenance plans for adaptive models without triggering full resubmissions.",
+    "gold_stance": "Conditional_Revision",
+    "barriers": [
+      "COU_Credibility",
+      "Lifecycle_Model_Drift"
+    ]
+  },
+  {
+    "comment_id": "FDA-2024-D-4689-0045",
+    "docket_id": "FDA-2024-D-4689",
+    "sector": "Academia",
+    "organization": "Center for Regulatory Biostatistics",
+    "date": "2025-03-28",
+    "excerpt": "Requiring independent out-of-distribution stress testing and transparent dataset provenance is essential before relying on foundation models in pivotal safety decisions.",
+    "gold_stance": "Support",
+    "barriers": [
+      "Data_Governance",
+      "COU_Credibility"
+    ]
+  },
+  {
+    "comment_id": "FDA-2026-N-5347-0008",
+    "docket_id": "FDA-2026-N-5347",
+    "sector": "NGO_Patient",
+    "organization": "Alternatives in Toxicology Consortium",
+    "date": "2026-04-10",
+    "excerpt": "Standardizing nonclinical testing terminology accelerates uptake of New Approach Methodologies (NAMs), yet cross-center acceptance criteria for organ-on-a-chip IVIVE assays remain fragmented.",
+    "gold_stance": "Conditional_Revision",
+    "barriers": [
+      "NAMs_IVIVE_Validation",
+      "Cross_Agency_Harmonization"
+    ]
+  },
+  {
+    "comment_id": "FDA-2023-N-0743-0091",
+    "docket_id": "FDA-2023-N-0743",
+    "sector": "CRO_Vendor",
+    "organization": "Quantitative Clinical Systems LLC",
+    "date": "2023-08-05",
+    "excerpt": "Without harmonized FDA-EMA-ICH expectations for AI model documentation, global sponsors face duplicative validation packages across jurisdictions.",
+    "gold_stance": "Concern_Opposition",
+    "barriers": [
+      "Cross_Agency_Harmonization",
+      "Data_Governance"
+    ]
+  }
+]

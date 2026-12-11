@@ -1,0 +1,50 @@
+{
+ "cutoff": "2026-12-10",
+ "label_model": "claude-sonnet-5",
+ "prompt_version": "2026-12-10.v1",
+ "dockets": {
+  "FDA-2023-N-0487": {
+   "title": "Discussion Paper: Artificial Intelligence in Drug Manufacturing, Notice; request for information and comments.",
+   "short": "AI in drug manufacturing (2023 discussion paper)"
+  },
+  "FDA-2023-N-0743": {
+   "title": "Using Artificial Intelligence and Machine Learning in the Development of Drug and Biological Products; Availability",
+   "short": "AI/ML in drug & biologic development (2023 discussion paper)"
+  },
+  "FDA-2024-D-4689": {
+   "title": "Considerations for the Use of Artificial Intelligence to Support Regulatory Decision-Making for Drug and Biological Products; Draft Guidance for Industry; Availability; Agency Information Collection Activities; Proposed Collection; Comment Request",
+   "short": "AI to support regulatory decision-making (2025 draft guidance)"
+  },
+  "FDA-2026-N-5347": {
+   "title": "Nonclinical Testing Terminology",
+   "short": "Nonclinical testing terminology / NAMs (2026)"
+  }
+ },
+ "n_attachments_listed": 229,
+ "n_attachments_text": 211,
+ "n_comments_no_text": 2,
+ "n_comments_with_excerpts": 441,
+ "n_fr_workshop_notices": 688,
+ "n_fr_draft_guidance_notices_2016": 1900,
+ "n_fr_draft_guidance_notices_2012": 2562,
+ "n_fr_topic_notices": 529,
+ "n_events_classified": 379,
+ "n_guidance_classified": 237,
+ "n_guidance_ai": 6,
+ "n_guidance_nams": 17,
+ "n_openalex_records": 905,
+ "n_openalex_unique": 863,
+ "n_openalex_analysed": 827,
+ "n_annotation_comments_drawn": 230,
+ "n_annotation_stance_found": 213,
+ "n_silver_coded": 6304,
+ "sector_rule_coded": 195,
+ "sector_llm_coded": 248,
+ "n_train_pool_comments": 211,
+ "n_excerpts_ocr": 201,
+ "n_excerpts_short": 44,
+ "n_attachment_files": 229,
+ "n_attachments": 213,
+ "n_attachment_files_ocr": 16,
+ "n_attachment_files_tabular": 6
+}

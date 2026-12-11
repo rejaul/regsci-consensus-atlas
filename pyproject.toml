@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "regsci-consensus-atlas"
+version = "0.1.0"
+description = "Cross-Agency Convergence & Workshop Intelligence Framework for AI/ML and NAMs Regulatory Science"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Rejaul Karim", email = "karimrej@msu.edu" }]
+dependencies = [
+    "pydantic>=2.7",
+    "requests>=2.32",
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "scipy>=1.13",
+    "scikit-learn>=1.5,<1.14",  # LogisticRegression(C=...) removed in 1.14
+    "networkx>=3.3",
+    "lifelines>=0.29",
+    "plotly>=5.22",
+    "matplotlib>=3.9",
+    "duckdb>=1.0",
+    "streamlit>=1.36",
+    "python-docx>=1.1",
+    "pypdf>=4.2",
+]
+
+[project.urls]
+Homepage = "https://github.com/rejaul/regsci-consensus-atlas"
+Repository = "https://github.com/rejaul/regsci-consensus-atlas"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.2", "ruff>=0.5"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

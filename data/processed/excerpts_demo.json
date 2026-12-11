@@ -1,0 +1,2920 @@
+[
+ {
+  "excerpt_id": "SYN-0000",
+  "comment_id": "FDA-2024-D-4689-SYN0000",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 0",
+  "date": "2025-05-04",
+  "excerpt": "We support the approach to Lifecycle Model Drift, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0001",
+  "comment_id": "FDA-2024-D-4689-SYN0001",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 1",
+  "date": "2023-09-18",
+  "excerpt": "We support the approach to Lifecycle Model Drift, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0002",
+  "comment_id": "FDA-2023-N-0743-SYN0002",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 2",
+  "date": "2026-08-01",
+  "excerpt": "We support FDA's proposal on COU Credibility and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0003",
+  "comment_id": "FDA-2026-N-5347-SYN0003",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 3",
+  "date": "2026-06-19",
+  "excerpt": "We support the approach to NAMs IVIVE Validation, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0004",
+  "comment_id": "FDA-2026-N-5347-SYN0004",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Government",
+  "organization": "Synthetic Org 4",
+  "date": "2024-04-04",
+  "excerpt": "We are concerned that the current treatment of NAMs IVIVE Validation imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0005",
+  "comment_id": "FDA-2026-N-5347-SYN0005",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 5",
+  "date": "2024-08-01",
+  "excerpt": "We support FDA's proposal on COU Credibility and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0006",
+  "comment_id": "FDA-2026-N-5347-SYN0006",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Academia",
+  "organization": "Synthetic Org 6",
+  "date": "2024-01-05",
+  "excerpt": "We support the approach to NAMs IVIVE Validation, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0007",
+  "comment_id": "FDA-2023-N-0487-SYN0007",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 7",
+  "date": "2025-01-16",
+  "excerpt": "We support the approach to NAMs IVIVE Validation, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0008",
+  "comment_id": "FDA-2023-N-0743-SYN0008",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 8",
+  "date": "2024-12-15",
+  "excerpt": "We support the approach to Lifecycle Model Drift, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0009",
+  "comment_id": "FDA-2023-N-0743-SYN0009",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Academia",
+  "organization": "Synthetic Org 9",
+  "date": "2024-08-04",
+  "excerpt": "We are concerned that the current treatment of Lifecycle Model Drift imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0010",
+  "comment_id": "FDA-2023-N-0487-SYN0010",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 10",
+  "date": "2024-11-23",
+  "excerpt": "We support the approach to Lifecycle Model Drift, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0011",
+  "comment_id": "FDA-2024-D-4689-SYN0011",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 11",
+  "date": "2026-05-13",
+  "excerpt": "We are concerned that the current treatment of Data Governance imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0012",
+  "comment_id": "FDA-2024-D-4689-SYN0012",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 12",
+  "date": "2024-02-06",
+  "excerpt": "We support FDA's proposal on Cross Agency Harmonization and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0013",
+  "comment_id": "FDA-2026-N-5347-SYN0013",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 13",
+  "date": "2023-06-16",
+  "excerpt": "We support FDA's proposal on NAMs IVIVE Validation and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0014",
+  "comment_id": "FDA-2024-D-4689-SYN0014",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 14",
+  "date": "2024-02-04",
+  "excerpt": "We support the approach to Data Governance, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0015",
+  "comment_id": "FDA-2024-D-4689-SYN0015",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 15",
+  "date": "2026-01-27",
+  "excerpt": "We support the approach to COU Credibility, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0016",
+  "comment_id": "FDA-2026-N-5347-SYN0016",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 16",
+  "date": "2026-03-19",
+  "excerpt": "We are concerned that the current treatment of NAMs IVIVE Validation imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "NAMs_IVIVE_Validation",
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0017",
+  "comment_id": "FDA-2024-D-4689-SYN0017",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Academia",
+  "organization": "Synthetic Org 17",
+  "date": "2024-05-24",
+  "excerpt": "We support the approach to Cross Agency Harmonization, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0018",
+  "comment_id": "FDA-2026-N-5347-SYN0018",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 18",
+  "date": "2025-12-17",
+  "excerpt": "We support the approach to COU Credibility, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0019",
+  "comment_id": "FDA-2026-N-5347-SYN0019",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Government",
+  "organization": "Synthetic Org 19",
+  "date": "2024-02-20",
+  "excerpt": "We support the approach to COU Credibility, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0020",
+  "comment_id": "FDA-2023-N-0743-SYN0020",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 20",
+  "date": "2023-06-25",
+  "excerpt": "We support FDA's proposal on Cross Agency Harmonization and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Cross_Agency_Harmonization",
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0021",
+  "comment_id": "FDA-2024-D-4689-SYN0021",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 21",
+  "date": "2025-08-16",
+  "excerpt": "We support FDA's proposal on Data Governance and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0022",
+  "comment_id": "FDA-2023-N-0487-SYN0022",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 22",
+  "date": "2023-03-09",
+  "excerpt": "We are concerned that the current treatment of COU Credibility imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0023",
+  "comment_id": "FDA-2023-N-0743-SYN0023",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Academia",
+  "organization": "Synthetic Org 23",
+  "date": "2026-01-26",
+  "excerpt": "We support FDA's proposal on NAMs IVIVE Validation and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "NAMs_IVIVE_Validation",
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0024",
+  "comment_id": "FDA-2024-D-4689-SYN0024",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 24",
+  "date": "2023-01-21",
+  "excerpt": "We support FDA's proposal on COU Credibility and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0025",
+  "comment_id": "FDA-2024-D-4689-SYN0025",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Government",
+  "organization": "Synthetic Org 25",
+  "date": "2025-10-18",
+  "excerpt": "We support FDA's proposal on NAMs IVIVE Validation and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0026",
+  "comment_id": "FDA-2026-N-5347-SYN0026",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 26",
+  "date": "2026-02-21",
+  "excerpt": "We support the approach to Cross Agency Harmonization, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Cross_Agency_Harmonization",
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0027",
+  "comment_id": "FDA-2023-N-0743-SYN0027",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Academia",
+  "organization": "Synthetic Org 27",
+  "date": "2024-12-28",
+  "excerpt": "We support the approach to Data Governance, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0028",
+  "comment_id": "FDA-2026-N-5347-SYN0028",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 28",
+  "date": "2026-03-18",
+  "excerpt": "We support the approach to Lifecycle Model Drift, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0029",
+  "comment_id": "FDA-2024-D-4689-SYN0029",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 29",
+  "date": "2024-08-10",
+  "excerpt": "We support FDA's proposal on Cross Agency Harmonization and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Cross_Agency_Harmonization",
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0030",
+  "comment_id": "FDA-2023-N-0743-SYN0030",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 30",
+  "date": "2023-12-04",
+  "excerpt": "We support the approach to Lifecycle Model Drift, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Lifecycle_Model_Drift",
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0031",
+  "comment_id": "FDA-2023-N-0487-SYN0031",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 31",
+  "date": "2023-06-16",
+  "excerpt": "We are concerned that the current treatment of COU Credibility imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0032",
+  "comment_id": "FDA-2026-N-5347-SYN0032",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 32",
+  "date": "2024-07-21",
+  "excerpt": "We support the approach to Data Governance, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Data_Governance",
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0033",
+  "comment_id": "FDA-2023-N-0487-SYN0033",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 33",
+  "date": "2024-03-07",
+  "excerpt": "We support the approach to Lifecycle Model Drift, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Lifecycle_Model_Drift",
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0034",
+  "comment_id": "FDA-2023-N-0743-SYN0034",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Government",
+  "organization": "Synthetic Org 34",
+  "date": "2024-09-04",
+  "excerpt": "We support FDA's proposal on NAMs IVIVE Validation and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0035",
+  "comment_id": "FDA-2023-N-0487-SYN0035",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Academia",
+  "organization": "Synthetic Org 35",
+  "date": "2025-08-18",
+  "excerpt": "We support FDA's proposal on Data Governance and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0036",
+  "comment_id": "FDA-2023-N-0487-SYN0036",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 36",
+  "date": "2023-11-04",
+  "excerpt": "We support the approach to COU Credibility, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0037",
+  "comment_id": "FDA-2023-N-0487-SYN0037",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 0",
+  "date": "2025-08-01",
+  "excerpt": "We support FDA's proposal on NAMs IVIVE Validation and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0038",
+  "comment_id": "FDA-2023-N-0487-SYN0038",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Government",
+  "organization": "Synthetic Org 1",
+  "date": "2025-06-21",
+  "excerpt": "We support FDA's proposal on Cross Agency Harmonization and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Cross_Agency_Harmonization",
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0039",
+  "comment_id": "FDA-2023-N-0487-SYN0039",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Academia",
+  "organization": "Synthetic Org 2",
+  "date": "2024-06-24",
+  "excerpt": "We support the approach to COU Credibility, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "COU_Credibility",
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0040",
+  "comment_id": "FDA-2026-N-5347-SYN0040",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 3",
+  "date": "2024-01-20",
+  "excerpt": "We support the approach to Lifecycle Model Drift, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Lifecycle_Model_Drift",
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0041",
+  "comment_id": "FDA-2024-D-4689-SYN0041",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 4",
+  "date": "2024-05-04",
+  "excerpt": "We support the approach to NAMs IVIVE Validation, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0042",
+  "comment_id": "FDA-2024-D-4689-SYN0042",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 5",
+  "date": "2024-08-12",
+  "excerpt": "We are concerned that the current treatment of Cross Agency Harmonization imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0043",
+  "comment_id": "FDA-2024-D-4689-SYN0043",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Government",
+  "organization": "Synthetic Org 6",
+  "date": "2026-06-18",
+  "excerpt": "We support FDA's proposal on COU Credibility and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "COU_Credibility",
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0044",
+  "comment_id": "FDA-2024-D-4689-SYN0044",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Government",
+  "organization": "Synthetic Org 7",
+  "date": "2026-04-19",
+  "excerpt": "We support FDA's proposal on Data Governance and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Data_Governance",
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0045",
+  "comment_id": "FDA-2023-N-0487-SYN0045",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 8",
+  "date": "2023-08-19",
+  "excerpt": "We support FDA's proposal on COU Credibility and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "COU_Credibility",
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0046",
+  "comment_id": "FDA-2026-N-5347-SYN0046",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Academia",
+  "organization": "Synthetic Org 9",
+  "date": "2025-10-11",
+  "excerpt": "We support the approach to Lifecycle Model Drift, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0047",
+  "comment_id": "FDA-2023-N-0487-SYN0047",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 10",
+  "date": "2026-03-05",
+  "excerpt": "We support FDA's proposal on COU Credibility and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0048",
+  "comment_id": "FDA-2026-N-5347-SYN0048",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 11",
+  "date": "2025-01-23",
+  "excerpt": "We support FDA's proposal on Data Governance and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0049",
+  "comment_id": "FDA-2023-N-0743-SYN0049",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 12",
+  "date": "2025-12-04",
+  "excerpt": "We are concerned that the current treatment of Data Governance imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Data_Governance",
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0050",
+  "comment_id": "FDA-2026-N-5347-SYN0050",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Government",
+  "organization": "Synthetic Org 13",
+  "date": "2025-07-26",
+  "excerpt": "We support the approach to Lifecycle Model Drift, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0051",
+  "comment_id": "FDA-2024-D-4689-SYN0051",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Academia",
+  "organization": "Synthetic Org 14",
+  "date": "2024-02-05",
+  "excerpt": "We support the approach to Lifecycle Model Drift, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Lifecycle_Model_Drift",
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0052",
+  "comment_id": "FDA-2023-N-0743-SYN0052",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 15",
+  "date": "2023-06-11",
+  "excerpt": "We are concerned that the current treatment of Data Governance imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0053",
+  "comment_id": "FDA-2023-N-0487-SYN0053",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 16",
+  "date": "2025-03-24",
+  "excerpt": "We support the approach to Data Governance, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0054",
+  "comment_id": "FDA-2024-D-4689-SYN0054",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 17",
+  "date": "2025-05-26",
+  "excerpt": "We support FDA's proposal on Lifecycle Model Drift and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Lifecycle_Model_Drift",
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0055",
+  "comment_id": "FDA-2023-N-0743-SYN0055",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 18",
+  "date": "2024-08-26",
+  "excerpt": "We support FDA's proposal on NAMs IVIVE Validation and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0056",
+  "comment_id": "FDA-2023-N-0743-SYN0056",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Government",
+  "organization": "Synthetic Org 19",
+  "date": "2024-01-14",
+  "excerpt": "We support FDA's proposal on NAMs IVIVE Validation and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0057",
+  "comment_id": "FDA-2024-D-4689-SYN0057",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Government",
+  "organization": "Synthetic Org 20",
+  "date": "2026-02-15",
+  "excerpt": "We support FDA's proposal on Data Governance and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0058",
+  "comment_id": "FDA-2024-D-4689-SYN0058",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 21",
+  "date": "2025-08-07",
+  "excerpt": "We are concerned that the current treatment of Data Governance imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0059",
+  "comment_id": "FDA-2023-N-0487-SYN0059",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Government",
+  "organization": "Synthetic Org 22",
+  "date": "2026-06-09",
+  "excerpt": "We support the approach to Data Governance, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0060",
+  "comment_id": "FDA-2024-D-4689-SYN0060",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Academia",
+  "organization": "Synthetic Org 23",
+  "date": "2023-01-07",
+  "excerpt": "We support the approach to Lifecycle Model Drift, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0061",
+  "comment_id": "FDA-2026-N-5347-SYN0061",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 24",
+  "date": "2023-11-09",
+  "excerpt": "We support FDA's proposal on Lifecycle Model Drift and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Lifecycle_Model_Drift",
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0062",
+  "comment_id": "FDA-2023-N-0487-SYN0062",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 25",
+  "date": "2026-04-03",
+  "excerpt": "We support the approach to Data Governance, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0063",
+  "comment_id": "FDA-2024-D-4689-SYN0063",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 26",
+  "date": "2023-09-03",
+  "excerpt": "We support the approach to Lifecycle Model Drift, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0064",
+  "comment_id": "FDA-2024-D-4689-SYN0064",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 27",
+  "date": "2024-12-18",
+  "excerpt": "We support the approach to COU Credibility, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0065",
+  "comment_id": "FDA-2023-N-0743-SYN0065",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Academia",
+  "organization": "Synthetic Org 28",
+  "date": "2026-04-15",
+  "excerpt": "We support the approach to COU Credibility, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0066",
+  "comment_id": "FDA-2026-N-5347-SYN0066",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 29",
+  "date": "2024-11-20",
+  "excerpt": "We support the approach to Cross Agency Harmonization, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0067",
+  "comment_id": "FDA-2024-D-4689-SYN0067",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Government",
+  "organization": "Synthetic Org 30",
+  "date": "2024-08-03",
+  "excerpt": "We support FDA's proposal on Data Governance and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Data_Governance",
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0068",
+  "comment_id": "FDA-2026-N-5347-SYN0068",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 31",
+  "date": "2026-11-08",
+  "excerpt": "We are concerned that the current treatment of NAMs IVIVE Validation imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "NAMs_IVIVE_Validation",
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0069",
+  "comment_id": "FDA-2023-N-0743-SYN0069",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Government",
+  "organization": "Synthetic Org 32",
+  "date": "2025-10-04",
+  "excerpt": "We support the approach to COU Credibility, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0070",
+  "comment_id": "FDA-2026-N-5347-SYN0070",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Academia",
+  "organization": "Synthetic Org 33",
+  "date": "2025-03-16",
+  "excerpt": "We support the approach to NAMs IVIVE Validation, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0071",
+  "comment_id": "FDA-2026-N-5347-SYN0071",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Academia",
+  "organization": "Synthetic Org 34",
+  "date": "2026-05-07",
+  "excerpt": "We are concerned that the current treatment of Lifecycle Model Drift imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Lifecycle_Model_Drift",
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0072",
+  "comment_id": "FDA-2026-N-5347-SYN0072",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 35",
+  "date": "2024-06-18",
+  "excerpt": "We are concerned that the current treatment of NAMs IVIVE Validation imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0073",
+  "comment_id": "FDA-2023-N-0743-SYN0073",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 36",
+  "date": "2023-03-08",
+  "excerpt": "We support the approach to Lifecycle Model Drift, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Lifecycle_Model_Drift",
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0074",
+  "comment_id": "FDA-2023-N-0743-SYN0074",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 0",
+  "date": "2023-04-14",
+  "excerpt": "We are concerned that the current treatment of COU Credibility imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0075",
+  "comment_id": "FDA-2023-N-0487-SYN0075",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 1",
+  "date": "2024-07-19",
+  "excerpt": "We support FDA's proposal on Data Governance and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0076",
+  "comment_id": "FDA-2023-N-0743-SYN0076",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Government",
+  "organization": "Synthetic Org 2",
+  "date": "2025-02-11",
+  "excerpt": "We support FDA's proposal on Cross Agency Harmonization and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Cross_Agency_Harmonization",
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0077",
+  "comment_id": "FDA-2024-D-4689-SYN0077",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Academia",
+  "organization": "Synthetic Org 3",
+  "date": "2026-04-12",
+  "excerpt": "We support the approach to NAMs IVIVE Validation, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0078",
+  "comment_id": "FDA-2023-N-0743-SYN0078",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Academia",
+  "organization": "Synthetic Org 4",
+  "date": "2023-03-25",
+  "excerpt": "We support FDA's proposal on Cross Agency Harmonization and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0079",
+  "comment_id": "FDA-2023-N-0487-SYN0079",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 5",
+  "date": "2026-05-04",
+  "excerpt": "We support the approach to Data Governance, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Data_Governance",
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0080",
+  "comment_id": "FDA-2026-N-5347-SYN0080",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 6",
+  "date": "2025-12-14",
+  "excerpt": "We are concerned that the current treatment of NAMs IVIVE Validation imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0081",
+  "comment_id": "FDA-2023-N-0743-SYN0081",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Government",
+  "organization": "Synthetic Org 7",
+  "date": "2025-09-22",
+  "excerpt": "We support the approach to COU Credibility, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0082",
+  "comment_id": "FDA-2023-N-0487-SYN0082",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Government",
+  "organization": "Synthetic Org 8",
+  "date": "2024-04-15",
+  "excerpt": "We support the approach to Lifecycle Model Drift, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Lifecycle_Model_Drift",
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0083",
+  "comment_id": "FDA-2023-N-0743-SYN0083",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 9",
+  "date": "2026-05-15",
+  "excerpt": "We support FDA's proposal on NAMs IVIVE Validation and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "NAMs_IVIVE_Validation",
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0084",
+  "comment_id": "FDA-2023-N-0487-SYN0084",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 10",
+  "date": "2026-11-20",
+  "excerpt": "We support FDA's proposal on Data Governance and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0085",
+  "comment_id": "FDA-2023-N-0743-SYN0085",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Academia",
+  "organization": "Synthetic Org 11",
+  "date": "2026-12-02",
+  "excerpt": "We are concerned that the current treatment of Data Governance imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0086",
+  "comment_id": "FDA-2024-D-4689-SYN0086",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 12",
+  "date": "2024-07-10",
+  "excerpt": "We support the approach to Lifecycle Model Drift, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Lifecycle_Model_Drift",
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0087",
+  "comment_id": "FDA-2024-D-4689-SYN0087",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 13",
+  "date": "2026-10-06",
+  "excerpt": "We support the approach to Lifecycle Model Drift, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0088",
+  "comment_id": "FDA-2024-D-4689-SYN0088",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Government",
+  "organization": "Synthetic Org 14",
+  "date": "2023-08-16",
+  "excerpt": "We support the approach to NAMs IVIVE Validation, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0089",
+  "comment_id": "FDA-2026-N-5347-SYN0089",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Academia",
+  "organization": "Synthetic Org 15",
+  "date": "2023-01-18",
+  "excerpt": "We are concerned that the current treatment of COU Credibility imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0090",
+  "comment_id": "FDA-2023-N-0743-SYN0090",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 16",
+  "date": "2024-03-12",
+  "excerpt": "We support the approach to Cross Agency Harmonization, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Cross_Agency_Harmonization",
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0091",
+  "comment_id": "FDA-2023-N-0743-SYN0091",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 17",
+  "date": "2025-11-07",
+  "excerpt": "We are concerned that the current treatment of COU Credibility imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0092",
+  "comment_id": "FDA-2023-N-0487-SYN0092",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 18",
+  "date": "2025-04-26",
+  "excerpt": "We support the approach to NAMs IVIVE Validation, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "NAMs_IVIVE_Validation",
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0093",
+  "comment_id": "FDA-2023-N-0487-SYN0093",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Government",
+  "organization": "Synthetic Org 19",
+  "date": "2024-09-22",
+  "excerpt": "We are concerned that the current treatment of Lifecycle Model Drift imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0094",
+  "comment_id": "FDA-2026-N-5347-SYN0094",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 20",
+  "date": "2024-12-02",
+  "excerpt": "We support FDA's proposal on Cross Agency Harmonization and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0095",
+  "comment_id": "FDA-2023-N-0487-SYN0095",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Government",
+  "organization": "Synthetic Org 21",
+  "date": "2025-05-01",
+  "excerpt": "We support the approach to NAMs IVIVE Validation, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0096",
+  "comment_id": "FDA-2024-D-4689-SYN0096",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 22",
+  "date": "2025-11-28",
+  "excerpt": "We support the approach to Cross Agency Harmonization, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0097",
+  "comment_id": "FDA-2023-N-0743-SYN0097",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 23",
+  "date": "2023-05-08",
+  "excerpt": "We support the approach to COU Credibility, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0098",
+  "comment_id": "FDA-2023-N-0487-SYN0098",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 24",
+  "date": "2026-08-22",
+  "excerpt": "We support FDA's proposal on Lifecycle Model Drift and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0099",
+  "comment_id": "FDA-2023-N-0487-SYN0099",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Academia",
+  "organization": "Synthetic Org 25",
+  "date": "2026-09-09",
+  "excerpt": "We support FDA's proposal on COU Credibility and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0100",
+  "comment_id": "FDA-2024-D-4689-SYN0100",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 26",
+  "date": "2023-02-23",
+  "excerpt": "We support FDA's proposal on NAMs IVIVE Validation and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0101",
+  "comment_id": "FDA-2024-D-4689-SYN0101",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 27",
+  "date": "2026-03-17",
+  "excerpt": "We support the approach to COU Credibility, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "COU_Credibility",
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0102",
+  "comment_id": "FDA-2023-N-0743-SYN0102",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 28",
+  "date": "2026-11-07",
+  "excerpt": "We support FDA's proposal on NAMs IVIVE Validation and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0103",
+  "comment_id": "FDA-2023-N-0743-SYN0103",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 29",
+  "date": "2025-12-19",
+  "excerpt": "We support FDA's proposal on COU Credibility and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0104",
+  "comment_id": "FDA-2024-D-4689-SYN0104",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Academia",
+  "organization": "Synthetic Org 30",
+  "date": "2026-03-18",
+  "excerpt": "We support the approach to NAMs IVIVE Validation, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "NAMs_IVIVE_Validation",
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0105",
+  "comment_id": "FDA-2024-D-4689-SYN0105",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Government",
+  "organization": "Synthetic Org 31",
+  "date": "2023-07-08",
+  "excerpt": "We support FDA's proposal on Cross Agency Harmonization and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0106",
+  "comment_id": "FDA-2023-N-0743-SYN0106",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Academia",
+  "organization": "Synthetic Org 32",
+  "date": "2023-08-02",
+  "excerpt": "We support the approach to Data Governance, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0107",
+  "comment_id": "FDA-2024-D-4689-SYN0107",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 33",
+  "date": "2026-09-09",
+  "excerpt": "We support the approach to Cross Agency Harmonization, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Cross_Agency_Harmonization",
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0108",
+  "comment_id": "FDA-2023-N-0487-SYN0108",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 34",
+  "date": "2025-02-03",
+  "excerpt": "We support FDA's proposal on COU Credibility and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0109",
+  "comment_id": "FDA-2023-N-0743-SYN0109",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Government",
+  "organization": "Synthetic Org 35",
+  "date": "2024-12-23",
+  "excerpt": "We support FDA's proposal on COU Credibility and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "COU_Credibility",
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0110",
+  "comment_id": "FDA-2026-N-5347-SYN0110",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 36",
+  "date": "2025-09-13",
+  "excerpt": "We are concerned that the current treatment of Lifecycle Model Drift imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0111",
+  "comment_id": "FDA-2024-D-4689-SYN0111",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 0",
+  "date": "2024-06-13",
+  "excerpt": "We are concerned that the current treatment of Cross Agency Harmonization imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0112",
+  "comment_id": "FDA-2023-N-0743-SYN0112",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 1",
+  "date": "2025-12-01",
+  "excerpt": "We support FDA's proposal on NAMs IVIVE Validation and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0113",
+  "comment_id": "FDA-2026-N-5347-SYN0113",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Government",
+  "organization": "Synthetic Org 2",
+  "date": "2025-06-04",
+  "excerpt": "We support the approach to Lifecycle Model Drift, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Lifecycle_Model_Drift",
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0114",
+  "comment_id": "FDA-2023-N-0487-SYN0114",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 3",
+  "date": "2024-09-08",
+  "excerpt": "We are concerned that the current treatment of Lifecycle Model Drift imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0115",
+  "comment_id": "FDA-2023-N-0743-SYN0115",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Government",
+  "organization": "Synthetic Org 4",
+  "date": "2023-03-21",
+  "excerpt": "We support FDA's proposal on Cross Agency Harmonization and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0116",
+  "comment_id": "FDA-2023-N-0743-SYN0116",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Government",
+  "organization": "Synthetic Org 5",
+  "date": "2023-12-09",
+  "excerpt": "We support the approach to Data Governance, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Data_Governance",
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0117",
+  "comment_id": "FDA-2024-D-4689-SYN0117",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 6",
+  "date": "2024-03-17",
+  "excerpt": "We support the approach to NAMs IVIVE Validation, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0118",
+  "comment_id": "FDA-2024-D-4689-SYN0118",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 7",
+  "date": "2024-12-21",
+  "excerpt": "We support the approach to NAMs IVIVE Validation, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0119",
+  "comment_id": "FDA-2024-D-4689-SYN0119",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Government",
+  "organization": "Synthetic Org 8",
+  "date": "2026-12-05",
+  "excerpt": "We support the approach to Lifecycle Model Drift, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Lifecycle_Model_Drift",
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0120",
+  "comment_id": "FDA-2024-D-4689-SYN0120",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Academia",
+  "organization": "Synthetic Org 9",
+  "date": "2024-07-24",
+  "excerpt": "We support FDA's proposal on Lifecycle Model Drift and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0121",
+  "comment_id": "FDA-2026-N-5347-SYN0121",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Government",
+  "organization": "Synthetic Org 10",
+  "date": "2026-10-13",
+  "excerpt": "We support FDA's proposal on COU Credibility and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0122",
+  "comment_id": "FDA-2026-N-5347-SYN0122",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 11",
+  "date": "2025-06-25",
+  "excerpt": "We support the approach to Data Governance, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0123",
+  "comment_id": "FDA-2026-N-5347-SYN0123",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 12",
+  "date": "2023-12-19",
+  "excerpt": "We support the approach to Cross Agency Harmonization, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0124",
+  "comment_id": "FDA-2026-N-5347-SYN0124",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 13",
+  "date": "2025-07-01",
+  "excerpt": "We support FDA's proposal on Data Governance and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0125",
+  "comment_id": "FDA-2023-N-0487-SYN0125",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 14",
+  "date": "2023-09-13",
+  "excerpt": "We support the approach to COU Credibility, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0126",
+  "comment_id": "FDA-2023-N-0743-SYN0126",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Academia",
+  "organization": "Synthetic Org 15",
+  "date": "2026-01-20",
+  "excerpt": "We are concerned that the current treatment of COU Credibility imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "COU_Credibility",
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0127",
+  "comment_id": "FDA-2023-N-0743-SYN0127",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Government",
+  "organization": "Synthetic Org 16",
+  "date": "2025-04-20",
+  "excerpt": "We support the approach to COU Credibility, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0128",
+  "comment_id": "FDA-2026-N-5347-SYN0128",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 17",
+  "date": "2024-01-20",
+  "excerpt": "We support the approach to Cross Agency Harmonization, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Cross_Agency_Harmonization",
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0129",
+  "comment_id": "FDA-2023-N-0743-SYN0129",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 18",
+  "date": "2024-04-28",
+  "excerpt": "We support the approach to NAMs IVIVE Validation, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0130",
+  "comment_id": "FDA-2023-N-0487-SYN0130",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Academia",
+  "organization": "Synthetic Org 19",
+  "date": "2023-04-18",
+  "excerpt": "We support FDA's proposal on Lifecycle Model Drift and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0131",
+  "comment_id": "FDA-2024-D-4689-SYN0131",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Academia",
+  "organization": "Synthetic Org 20",
+  "date": "2024-12-01",
+  "excerpt": "We support the approach to NAMs IVIVE Validation, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0132",
+  "comment_id": "FDA-2026-N-5347-SYN0132",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Academia",
+  "organization": "Synthetic Org 21",
+  "date": "2023-11-21",
+  "excerpt": "We are concerned that the current treatment of Lifecycle Model Drift imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0133",
+  "comment_id": "FDA-2026-N-5347-SYN0133",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 22",
+  "date": "2026-01-10",
+  "excerpt": "We support FDA's proposal on Cross Agency Harmonization and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Cross_Agency_Harmonization",
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0134",
+  "comment_id": "FDA-2023-N-0487-SYN0134",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Academia",
+  "organization": "Synthetic Org 23",
+  "date": "2025-04-18",
+  "excerpt": "We support the approach to COU Credibility, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0135",
+  "comment_id": "FDA-2026-N-5347-SYN0135",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Academia",
+  "organization": "Synthetic Org 24",
+  "date": "2023-07-22",
+  "excerpt": "We support FDA's proposal on Data Governance and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0136",
+  "comment_id": "FDA-2023-N-0487-SYN0136",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 25",
+  "date": "2024-04-14",
+  "excerpt": "We support FDA's proposal on COU Credibility and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "COU_Credibility",
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0137",
+  "comment_id": "FDA-2023-N-0743-SYN0137",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 26",
+  "date": "2026-09-22",
+  "excerpt": "We support the approach to NAMs IVIVE Validation, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "NAMs_IVIVE_Validation",
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0138",
+  "comment_id": "FDA-2024-D-4689-SYN0138",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Government",
+  "organization": "Synthetic Org 27",
+  "date": "2024-01-19",
+  "excerpt": "We are concerned that the current treatment of Data Governance imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0139",
+  "comment_id": "FDA-2024-D-4689-SYN0139",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 28",
+  "date": "2024-01-24",
+  "excerpt": "We are concerned that the current treatment of Data Governance imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Data_Governance",
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0140",
+  "comment_id": "FDA-2023-N-0487-SYN0140",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Academia",
+  "organization": "Synthetic Org 29",
+  "date": "2026-09-24",
+  "excerpt": "We support the approach to Data Governance, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Data_Governance",
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0141",
+  "comment_id": "FDA-2023-N-0743-SYN0141",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 30",
+  "date": "2023-02-16",
+  "excerpt": "We support FDA's proposal on NAMs IVIVE Validation and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0142",
+  "comment_id": "FDA-2026-N-5347-SYN0142",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 31",
+  "date": "2023-01-09",
+  "excerpt": "We support FDA's proposal on COU Credibility and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0143",
+  "comment_id": "FDA-2024-D-4689-SYN0143",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 32",
+  "date": "2023-12-04",
+  "excerpt": "We support the approach to COU Credibility, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0144",
+  "comment_id": "FDA-2023-N-0743-SYN0144",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Government",
+  "organization": "Synthetic Org 33",
+  "date": "2025-11-03",
+  "excerpt": "We support FDA's proposal on NAMs IVIVE Validation and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "NAMs_IVIVE_Validation",
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0145",
+  "comment_id": "FDA-2023-N-0487-SYN0145",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Academia",
+  "organization": "Synthetic Org 34",
+  "date": "2026-11-07",
+  "excerpt": "We support the approach to COU Credibility, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "COU_Credibility",
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0146",
+  "comment_id": "FDA-2026-N-5347-SYN0146",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 35",
+  "date": "2026-10-19",
+  "excerpt": "We support the approach to Lifecycle Model Drift, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0147",
+  "comment_id": "FDA-2026-N-5347-SYN0147",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 36",
+  "date": "2023-11-09",
+  "excerpt": "We are concerned that the current treatment of COU Credibility imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0148",
+  "comment_id": "FDA-2026-N-5347-SYN0148",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 0",
+  "date": "2026-03-10",
+  "excerpt": "We are concerned that the current treatment of Data Governance imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Data_Governance",
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0149",
+  "comment_id": "FDA-2023-N-0743-SYN0149",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Academia",
+  "organization": "Synthetic Org 1",
+  "date": "2025-06-27",
+  "excerpt": "We support the approach to COU Credibility, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0150",
+  "comment_id": "FDA-2024-D-4689-SYN0150",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 2",
+  "date": "2024-03-17",
+  "excerpt": "We support the approach to NAMs IVIVE Validation, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0151",
+  "comment_id": "FDA-2024-D-4689-SYN0151",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Academia",
+  "organization": "Synthetic Org 3",
+  "date": "2025-01-03",
+  "excerpt": "We support the approach to Data Governance, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0152",
+  "comment_id": "FDA-2024-D-4689-SYN0152",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 4",
+  "date": "2024-05-07",
+  "excerpt": "We support FDA's proposal on Data Governance and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0153",
+  "comment_id": "FDA-2024-D-4689-SYN0153",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Academia",
+  "organization": "Synthetic Org 5",
+  "date": "2023-03-13",
+  "excerpt": "We support FDA's proposal on Data Governance and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Data_Governance",
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0154",
+  "comment_id": "FDA-2023-N-0743-SYN0154",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 6",
+  "date": "2024-09-07",
+  "excerpt": "We support FDA's proposal on Cross Agency Harmonization and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Cross_Agency_Harmonization",
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0155",
+  "comment_id": "FDA-2026-N-5347-SYN0155",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Academia",
+  "organization": "Synthetic Org 7",
+  "date": "2023-06-12",
+  "excerpt": "We support the approach to Lifecycle Model Drift, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0156",
+  "comment_id": "FDA-2024-D-4689-SYN0156",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 8",
+  "date": "2024-07-03",
+  "excerpt": "We are concerned that the current treatment of Cross Agency Harmonization imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0157",
+  "comment_id": "FDA-2023-N-0487-SYN0157",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 9",
+  "date": "2023-08-21",
+  "excerpt": "We support the approach to Cross Agency Harmonization, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0158",
+  "comment_id": "FDA-2024-D-4689-SYN0158",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 10",
+  "date": "2025-01-07",
+  "excerpt": "We support the approach to Cross Agency Harmonization, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0159",
+  "comment_id": "FDA-2026-N-5347-SYN0159",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Government",
+  "organization": "Synthetic Org 11",
+  "date": "2023-12-08",
+  "excerpt": "We support FDA's proposal on COU Credibility and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "COU_Credibility",
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0160",
+  "comment_id": "FDA-2023-N-0743-SYN0160",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 12",
+  "date": "2023-05-18",
+  "excerpt": "We support FDA's proposal on COU Credibility and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0161",
+  "comment_id": "FDA-2023-N-0743-SYN0161",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 13",
+  "date": "2024-06-18",
+  "excerpt": "We support FDA's proposal on NAMs IVIVE Validation and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0162",
+  "comment_id": "FDA-2023-N-0743-SYN0162",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 14",
+  "date": "2024-06-23",
+  "excerpt": "We support FDA's proposal on Lifecycle Model Drift and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0163",
+  "comment_id": "FDA-2026-N-5347-SYN0163",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 15",
+  "date": "2023-06-11",
+  "excerpt": "We support the approach to Lifecycle Model Drift, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0164",
+  "comment_id": "FDA-2024-D-4689-SYN0164",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Government",
+  "organization": "Synthetic Org 16",
+  "date": "2024-03-08",
+  "excerpt": "We support the approach to Data Governance, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0165",
+  "comment_id": "FDA-2026-N-5347-SYN0165",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 17",
+  "date": "2026-02-08",
+  "excerpt": "We support the approach to NAMs IVIVE Validation, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0166",
+  "comment_id": "FDA-2023-N-0743-SYN0166",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Academia",
+  "organization": "Synthetic Org 18",
+  "date": "2026-06-07",
+  "excerpt": "We are concerned that the current treatment of Data Governance imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0167",
+  "comment_id": "FDA-2023-N-0487-SYN0167",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 19",
+  "date": "2023-01-27",
+  "excerpt": "We support the approach to Data Governance, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0168",
+  "comment_id": "FDA-2023-N-0487-SYN0168",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Academia",
+  "organization": "Synthetic Org 20",
+  "date": "2024-07-20",
+  "excerpt": "We support FDA's proposal on COU Credibility and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0169",
+  "comment_id": "FDA-2026-N-5347-SYN0169",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 21",
+  "date": "2024-08-19",
+  "excerpt": "We support the approach to Lifecycle Model Drift, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0170",
+  "comment_id": "FDA-2023-N-0487-SYN0170",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 22",
+  "date": "2026-02-11",
+  "excerpt": "We support FDA's proposal on COU Credibility and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "COU_Credibility",
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0171",
+  "comment_id": "FDA-2023-N-0743-SYN0171",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 23",
+  "date": "2023-01-05",
+  "excerpt": "We are concerned that the current treatment of COU Credibility imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0172",
+  "comment_id": "FDA-2023-N-0487-SYN0172",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 24",
+  "date": "2025-08-19",
+  "excerpt": "We are concerned that the current treatment of Cross Agency Harmonization imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0173",
+  "comment_id": "FDA-2023-N-0743-SYN0173",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 25",
+  "date": "2026-06-10",
+  "excerpt": "We are concerned that the current treatment of Data Governance imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0174",
+  "comment_id": "FDA-2023-N-0743-SYN0174",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 26",
+  "date": "2024-10-14",
+  "excerpt": "We are concerned that the current treatment of Cross Agency Harmonization imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Cross_Agency_Harmonization",
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0175",
+  "comment_id": "FDA-2024-D-4689-SYN0175",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 27",
+  "date": "2024-05-25",
+  "excerpt": "We are concerned that the current treatment of Data Governance imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0176",
+  "comment_id": "FDA-2023-N-0743-SYN0176",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Government",
+  "organization": "Synthetic Org 28",
+  "date": "2026-11-02",
+  "excerpt": "We support FDA's proposal on NAMs IVIVE Validation and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "NAMs_IVIVE_Validation",
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0177",
+  "comment_id": "FDA-2024-D-4689-SYN0177",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 29",
+  "date": "2024-01-02",
+  "excerpt": "We support FDA's proposal on Data Governance and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Data_Governance",
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0178",
+  "comment_id": "FDA-2023-N-0487-SYN0178",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 30",
+  "date": "2026-03-01",
+  "excerpt": "We support the approach to Data Governance, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0179",
+  "comment_id": "FDA-2023-N-0487-SYN0179",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 31",
+  "date": "2023-12-12",
+  "excerpt": "We are concerned that the current treatment of Data Governance imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Data_Governance",
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0180",
+  "comment_id": "FDA-2026-N-5347-SYN0180",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 32",
+  "date": "2024-07-10",
+  "excerpt": "We support FDA's proposal on Data Governance and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Data_Governance",
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0181",
+  "comment_id": "FDA-2026-N-5347-SYN0181",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 33",
+  "date": "2025-07-22",
+  "excerpt": "We are concerned that the current treatment of Data Governance imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Data_Governance",
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0182",
+  "comment_id": "FDA-2026-N-5347-SYN0182",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 34",
+  "date": "2025-12-26",
+  "excerpt": "We support the approach to NAMs IVIVE Validation, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0183",
+  "comment_id": "FDA-2024-D-4689-SYN0183",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 35",
+  "date": "2024-12-04",
+  "excerpt": "We support the approach to Data Governance, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0184",
+  "comment_id": "FDA-2026-N-5347-SYN0184",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Academia",
+  "organization": "Synthetic Org 36",
+  "date": "2026-01-11",
+  "excerpt": "We support FDA's proposal on Data Governance and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0185",
+  "comment_id": "FDA-2023-N-0743-SYN0185",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "Academia",
+  "organization": "Synthetic Org 0",
+  "date": "2024-05-10",
+  "excerpt": "We support FDA's proposal on Cross Agency Harmonization and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0186",
+  "comment_id": "FDA-2026-N-5347-SYN0186",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "CRO_Vendor",
+  "organization": "Synthetic Org 1",
+  "date": "2024-08-02",
+  "excerpt": "We are concerned that the current treatment of NAMs IVIVE Validation imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0187",
+  "comment_id": "FDA-2024-D-4689-SYN0187",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 2",
+  "date": "2025-11-21",
+  "excerpt": "We support the approach to NAMs IVIVE Validation, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0188",
+  "comment_id": "FDA-2024-D-4689-SYN0188",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 3",
+  "date": "2025-02-08",
+  "excerpt": "We support FDA's proposal on COU Credibility and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "COU_Credibility",
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0189",
+  "comment_id": "FDA-2023-N-0743-SYN0189",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 4",
+  "date": "2025-10-02",
+  "excerpt": "We support FDA's proposal on Data Governance and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0190",
+  "comment_id": "FDA-2026-N-5347-SYN0190",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Academia",
+  "organization": "Synthetic Org 5",
+  "date": "2023-11-17",
+  "excerpt": "We support the approach to NAMs IVIVE Validation, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "NAMs_IVIVE_Validation",
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0191",
+  "comment_id": "FDA-2023-N-0487-SYN0191",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 6",
+  "date": "2025-12-16",
+  "excerpt": "We support FDA's proposal on NAMs IVIVE Validation and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0192",
+  "comment_id": "FDA-2026-N-5347-SYN0192",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 7",
+  "date": "2026-08-28",
+  "excerpt": "We are concerned that the current treatment of Lifecycle Model Drift imposes burdens without clear benefit.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Lifecycle_Model_Drift"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0193",
+  "comment_id": "FDA-2023-N-0487-SYN0193",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Academia",
+  "organization": "Synthetic Org 8",
+  "date": "2023-10-18",
+  "excerpt": "We support the approach to NAMs IVIVE Validation, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0194",
+  "comment_id": "FDA-2024-D-4689-SYN0194",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 9",
+  "date": "2025-04-18",
+  "excerpt": "We support the approach to Cross Agency Harmonization, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0195",
+  "comment_id": "FDA-2023-N-0487-SYN0195",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 10",
+  "date": "2025-11-12",
+  "excerpt": "We support the approach to NAMs IVIVE Validation, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "NAMs_IVIVE_Validation"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0196",
+  "comment_id": "FDA-2026-N-5347-SYN0196",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "Industry_Trade",
+  "organization": "Synthetic Org 11",
+  "date": "2025-11-27",
+  "excerpt": "We support FDA's proposal on Data Governance and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0197",
+  "comment_id": "FDA-2026-N-5347-SYN0197",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 12",
+  "date": "2026-09-02",
+  "excerpt": "We support FDA's proposal on COU Credibility and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "COU_Credibility"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0198",
+  "comment_id": "FDA-2024-D-4689-SYN0198",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "NGO_Patient",
+  "organization": "Synthetic Org 13",
+  "date": "2023-05-28",
+  "excerpt": "We support FDA's proposal on Cross Agency Harmonization and encourage timely finalization of this framework.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Cross_Agency_Harmonization"
+  ],
+  "synthetic": true
+ },
+ {
+  "excerpt_id": "SYN-0199",
+  "comment_id": "FDA-2023-N-0487-SYN0199",
+  "docket_id": "FDA-2023-N-0487",
+  "sector": "Academia",
+  "organization": "Synthetic Org 14",
+  "date": "2023-03-16",
+  "excerpt": "We support the approach to Data Governance, provided FDA clarifies expectations and revises the scope.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "Data_Governance"
+  ],
+  "synthetic": true
+ },
+ {
+  "comment_id": "FDA-2024-D-4689-0012",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Industry_Trade",
+  "organization": "Example BioPharma Alliance",
+  "date": "2025-03-14",
+  "excerpt": "We strongly support the risk-based Context-of-Use (COU) credibility framework, provided FDA clarifies lifecycle maintenance plans for adaptive models without triggering full resubmissions.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "COU_Credibility",
+   "Lifecycle_Model_Drift"
+  ],
+  "excerpt_id": "FDA-2024-D-4689-0012",
+  "synthetic": true
+ },
+ {
+  "comment_id": "FDA-2024-D-4689-0045",
+  "docket_id": "FDA-2024-D-4689",
+  "sector": "Academia",
+  "organization": "Center for Regulatory Biostatistics",
+  "date": "2025-03-28",
+  "excerpt": "Requiring independent out-of-distribution stress testing and transparent dataset provenance is essential before relying on foundation models in pivotal safety decisions.",
+  "gold_stance": "Support",
+  "barriers": [
+   "Data_Governance",
+   "COU_Credibility"
+  ],
+  "excerpt_id": "FDA-2024-D-4689-0045",
+  "synthetic": true
+ },
+ {
+  "comment_id": "FDA-2026-N-5347-0008",
+  "docket_id": "FDA-2026-N-5347",
+  "sector": "NGO_Patient",
+  "organization": "Alternatives in Toxicology Consortium",
+  "date": "2026-04-10",
+  "excerpt": "Standardizing nonclinical testing terminology accelerates uptake of New Approach Methodologies (NAMs), yet cross-center acceptance criteria for organ-on-a-chip IVIVE assays remain fragmented.",
+  "gold_stance": "Conditional_Revision",
+  "barriers": [
+   "NAMs_IVIVE_Validation",
+   "Cross_Agency_Harmonization"
+  ],
+  "excerpt_id": "FDA-2026-N-5347-0008",
+  "synthetic": true
+ },
+ {
+  "comment_id": "FDA-2023-N-0743-0091",
+  "docket_id": "FDA-2023-N-0743",
+  "sector": "CRO_Vendor",
+  "organization": "Quantitative Clinical Systems LLC",
+  "date": "2023-08-05",
+  "excerpt": "Without harmonized FDA-EMA-ICH expectations for AI model documentation, global sponsors face duplicative validation packages across jurisdictions.",
+  "gold_stance": "Concern_Opposition",
+  "barriers": [
+   "Cross_Agency_Harmonization",
+   "Data_Governance"
+  ],
+  "excerpt_id": "FDA-2023-N-0743-0091",
+  "synthetic": true
+ }
+]

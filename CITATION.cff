@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "regsci-consensus-atlas"
+abstract: >-
+  Reproducible pipeline and dashboard quantifying cross-agency and stakeholder
+  convergence on AI/ML and New Approach Methodologies (NAMs) in regulatory science:
+  docket-comment stance analytics with split-conformal uncertainty, a cross-agency
+  co-authorship network, and workshop-to-guidance lag modelling.
+type: software
+authors:
+  - family-names: "Karim"
+    given-names: "Rejaul"
+    affiliation: "Independent Researcher"
+    email: "karimrej@msu.edu"
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/rejaul/regsci-consensus-atlas"
+url: "https://github.com/rejaul/regsci-consensus-atlas"
+keywords:
+  - regulatory science
+  - FDA
+  - New Approach Methodologies
+  - artificial intelligence
+  - conformal prediction
+  - public comments
